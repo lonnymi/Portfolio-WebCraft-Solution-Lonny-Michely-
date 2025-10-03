@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contactez l'agence WebCraft Solutions.">
+  <title>WebCraft Solutions — Contact</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="assets/logo.svg">
+</head>
+<body>
+  <a class="skip-link" href="#main">Aller au contenu</a>
+  
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Accueil WebCraft Solutions">
+        <img src="assets/logo.svg" alt="Logo WebCraft Solutions" width="40" height="40">
+        <span class="brand-text">WebCraft Solutions</span>
+      </a>
+      <nav class="site-nav" aria-label="Navigation principale">
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="about.html">À propos</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <section aria-labelledby="contact-title" class="contact">
+      <h1 id="contact-title">Parlons de votre projet</h1>
+      <p>Remplissez le formulaire : nous vous répondons sous 24h ouvrées.</p>
+
+      <form id="contact-form" novalidate aria-describedby="form-status">
+        <div class="form-field">
+          <label for="name">Nom <span aria-hidden="true">*</span></label>
+          <input id="name" name="name" type="text" required aria-required="true" autocomplete="name">
+          <p class="field-error" id="err-name" role="alert" hidden>Veuillez indiquer votre nom.</p>
+        </div>
+
+        <div class="form-field">
+          <label for="email">Email <span aria-hidden="true">*</span></label>
+          <input id="email" name="email" type="email" required aria-required="true" inputmode="email" autocomplete="email">
+          <p class="field-error" id="err-email" role="alert" hidden>Veuillez saisir un email valide.</p>
+        </div>
+
+        <div class="form-field">
+          <label for="message">Message <span aria-hidden="true">*</span></label>
+          <textarea id="message" name="message" rows="6" required aria-required="true"></textarea>
+          <p class="field-error" id="err-message" role="alert" hidden>Votre message est requis.</p>
+        </div>
+
+        <button type="submit" class="btn">Envoyer</button>
+        <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> WebCraft Solutions. Tous droits réservés.</p>
+      <ul class="social">
+        <li><a href="#">LinkedIn</a></li>
+        <li><a href="#">GitHub</a></li>
+        <li><a href="#">Twitter</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script defer src="js/contact.js"></script>
+</body>
+</html>
